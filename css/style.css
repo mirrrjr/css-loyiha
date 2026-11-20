@@ -404,6 +404,9 @@ header {
 }
 
 /* Blog */
+#blog {
+  padding-bottom: 140px;
+}
 .blog-item {
   background-color: #f8faff;
   display: inline-block;
@@ -490,4 +493,60 @@ header {
   position: absolute;
   top: 20px;
   left: 0;
+}
+
+/* Partners */
+#partners .container {
+  text-align: center;
+}
+
+#partners img {
+  margin-right: 115px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 120px;
+  padding: 120px 0;
+  text-align: center;
+  background-color: #021017;
+}
+
+.footer-logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+.footer-nav_items {
+  margin: 20px 0;
+}
+.footer-nav_item {
+  display: inline-block;
+  margin-right: 40px;
+}
+
+.footer-nav_item a {
+  text-transform: uppercase;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.footer-links a {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #fff;
+  padding: 15px;
+  transition: all 0.3s ease;
+}
+.footer-links a:hover {
+  background: linear-gradient(to right, red, blue);
+}
+.footer-links i {
+  color: #000;
+}
+.footer-links a:hover i {
+  color: #fff;
 }

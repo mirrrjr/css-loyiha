@@ -7,6 +7,10 @@
   text-decoration: none;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .container {
   width: 1140px;
   margin: 0 auto;
@@ -569,4 +573,31 @@ header {
 }
 .footer-links a:hover i {
   color: #fff;
+}
+
+/* contact */
+#contact {
+  padding-top: 200px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin: 5px 0 20px 0;
+}
+
+.contact-btn {
+  background-color: #2e856f;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.contact-btn:hover {
+  background-color: #006a4a;
 }

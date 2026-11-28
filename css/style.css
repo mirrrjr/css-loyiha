@@ -23,14 +23,9 @@ html {
 .button {
   border: 0;
   padding: 20px 15px;
-<<<<<<< HEAD
-  background: linear-gradient(to right, blue 0%, purple, blue 100%);
-  background-size: 200% auto;
-=======
   background: linear-gradient(to right, #1345e6, #ed239f 51%, #1345e6);
   background-size: 200% 100%;
   background-position: left;
->>>>>>> b647f1e1fb1e35f4e61c87739369de0ee8dd2de9
   border-radius: 5px;
   color: #fff;
   text-transform: uppercase;
@@ -41,11 +36,7 @@ html {
 }
 
 .button:hover {
-<<<<<<< HEAD
   background-position: right center;
-=======
-  background-position: right;
->>>>>>> b647f1e1fb1e35f4e61c87739369de0ee8dd2de9
 }
 
 .section__subtile {
@@ -184,7 +175,7 @@ header {
   color: rgb(0, 0, 0);
 }
 
-#main-section > .container > div {
+#main-section>.container>div {
   width: 50%;
   float: left;
 }
@@ -229,7 +220,7 @@ header {
   padding: 140px 0;
 }
 
-#about-me > .container > div {
+#about-me>.container>div {
   width: 50%;
   float: left;
 }
@@ -289,29 +280,34 @@ header {
 }
 
 /* Clients */
-.clients-section > div {
+.clients-section>div {
   width: 50%;
   float: left;
 }
+
 .clients-info__name {
   font-size: 20px;
   margin-bottom: 4px;
   color: #05364d;
 }
+
 .clients-info__position {
   margin-bottom: 20px;
   color: #797979;
   font-size: 14px;
 }
+
 .clients-info__descripton {
   color: #797979;
   font-size: 16px;
   line-height: 30px;
   margin-bottom: 20px;
 }
+
 .fa-star {
   color: rgb(216, 216, 3);
 }
+
 .fa-star__unlike {
   color: #7a7a7a;
 }
@@ -334,6 +330,7 @@ header {
   transition: all 0.3s ease;
   cursor: pointer;
 }
+
 .portfolio-list li.active {
   color: #1440ee;
 }
@@ -346,6 +343,7 @@ header {
   margin-top: 50px;
   position: relative;
 }
+
 .portfolio-item {
   position: relative;
   display: inline-block;
@@ -353,6 +351,7 @@ header {
   padding: 20px 10px;
   cursor: pointer;
 }
+
 .portfolio-item img {
   width: 100%;
 }
@@ -368,6 +367,7 @@ header {
   visibility: hidden;
   transition: all 0.3s ease;
 }
+
 .portfolio-item:hover .portfolio-overlay {
   opacity: 0.8;
   visibility: visible;
@@ -375,6 +375,7 @@ header {
   top: 20px;
   z-index: 10;
 }
+
 .portfolio-info {
   position: absolute;
   bottom: 40px;
@@ -384,12 +385,14 @@ header {
   transition: all 0.3s ease;
   z-index: 11;
 }
+
 .portfolio-item:hover .portfolio-info {
   opacity: 1;
   visibility: visible;
   bottom: 24px;
   left: 60px;
 }
+
 .portfolio-info h4 {
   font-size: 20px;
   font-weight: 500;
@@ -397,6 +400,7 @@ header {
   margin-bottom: 5px;
   color: #fff;
 }
+
 .portfolio-info p {
   color: #fff;
   font-size: 14px;
@@ -410,6 +414,7 @@ header {
   top: 0;
   right: 0;
 }
+
 .portfolio-item-3 {
   position: absolute;
   top: 322px;
@@ -420,6 +425,7 @@ header {
 #blog {
   padding-bottom: 140px;
 }
+
 .blog-item {
   background-color: #f8faff;
   display: inline-block;
@@ -451,20 +457,24 @@ header {
 .blog-top {
   margin: 10px 0;
 }
+
 .blog-top i {
   margin-right: 10px;
   font-size: 16px;
   color: #666;
 }
+
 .blog-top span {
   display: inline-block;
   color: #666;
   margin-right: 30px;
   transition: all 0.4s ease 0s;
 }
+
 .blog-top span:hover {
   color: #1345e6;
 }
+
 .blog-top i:hover {
   color: #1345e6;
 }
@@ -480,6 +490,7 @@ header {
   margin-top: 20px;
   margin-bottom: 15px;
 }
+
 .blog-details p {
   color: #797979;
   font-weight: 300;
@@ -497,6 +508,7 @@ header {
   position: relative;
   transition: all 0.4s ease 0s;
 }
+
 .blog-details a:hover {
   color: #ed239f;
 }
@@ -533,9 +545,11 @@ header {
   font-weight: 700;
   color: #fff;
 }
+
 .footer-nav_items {
   margin: 20px 0;
 }
+
 .footer-nav_item {
   display: inline-block;
   margin-right: 40px;
@@ -576,10 +590,12 @@ header {
   transform: scale(1);
   transform-origin: center;
 }
+
 .footer-links i {
   color: #000;
   font-size: 20px;
 }
+
 .footer-links a:hover i {
   color: #fff;
 }
@@ -607,6 +623,7 @@ textarea {
   border-radius: 4px;
   cursor: pointer;
 }
+
 .contact-btn:hover {
   background-color: #006a4a;
 }

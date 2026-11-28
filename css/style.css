@@ -7,6 +7,10 @@
   text-decoration: none;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .container {
   width: 1140px;
   margin: 0 auto;
@@ -19,20 +23,20 @@
 .button {
   border: 0;
   padding: 20px 15px;
-  background-image: linear-gradient(to right, blue, red);
+  background: linear-gradient(to right, #1345e6, #ed239f 51%, #1345e6);
+  background-size: 200% 100%;
+  background-position: left;
   border-radius: 5px;
   color: #fff;
   text-transform: uppercase;
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 1s ease;
+  transition: background-position 0.5s ease;
 }
 
 .button:hover {
-  /* color: blue; */
-  background-image: linear-gradient(to right, red, blue);
-  /* outline: 2px solid blue; */
+  background-position: right;
 }
 
 .section__subtile {
@@ -171,7 +175,7 @@ header {
   color: rgb(0, 0, 0);
 }
 
-#main-section>.container>div {
+#main-section > .container > div {
   width: 50%;
   float: left;
 }
@@ -198,7 +202,10 @@ header {
 .statistics-item h3 {
   font-size: 27px;
   margin-bottom: 5px;
-  color: #930ce2;
+  color: transparent;
+  background: linear-gradient(90deg, #1345e6, #ed239f);
+  background-clip: text;
+  -webkit-background-clip: text;
 }
 
 .statistics-item p {
@@ -213,7 +220,7 @@ header {
   padding: 140px 0;
 }
 
-#about-me>.container>div {
+#about-me > .container > div {
   width: 50%;
   float: left;
 }
@@ -398,4 +405,199 @@ header {
   position: absolute;
   top: 322px;
   right: 0;
+}
+
+/* Blog */
+#blog {
+  padding-bottom: 140px;
+}
+.blog-item {
+  background-color: #f8faff;
+  display: inline-block;
+  width: 30%;
+  transition: all 0.3s ease;
+  margin: 0 10px;
+}
+
+.thumb {
+  overflow: hidden;
+  width: 100%;
+}
+
+.thumb img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.blog-item:hover .thumb img {
+  transform: scale(1.2);
+}
+
+.blog-item:hover {
+  box-shadow: 0 10px 20px #d662091a;
+  background-color: #fff;
+}
+
+.blog-top {
+  margin: 10px 0;
+}
+.blog-top i {
+  margin-right: 10px;
+  font-size: 16px;
+  color: #666;
+}
+.blog-top span {
+  display: inline-block;
+  color: #666;
+  margin-right: 30px;
+  transition: all 0.4s ease 0s;
+}
+.blog-top span:hover {
+  color: #1345e6;
+}
+.blog-top i:hover {
+  color: #1345e6;
+}
+
+.blog-details {
+  padding: 32px 30px 37px;
+}
+
+.blog-details h4 {
+  font-weight: 700;
+  color: #05364d;
+  font-size: 20px;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+.blog-details p {
+  color: #797979;
+  font-weight: 300;
+  line-height: 28px;
+  text-align: justify;
+  margin-bottom: 22px;
+}
+
+.blog-details a {
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #05364d;
+  display: inline-block;
+  position: relative;
+  transition: all 0.4s ease 0s;
+}
+.blog-details a:hover {
+  color: #ed239f;
+}
+
+.blog-details a::before {
+  content: "";
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, #1345e6, #ed239f);
+  position: absolute;
+  top: 20px;
+  left: 0;
+}
+
+/* Partners */
+#partners .container {
+  text-align: center;
+}
+
+#partners img {
+  margin-right: 115px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 120px;
+  padding: 120px 0;
+  text-align: center;
+  background-color: #021017;
+}
+
+.footer-logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+.footer-nav_items {
+  margin: 20px 0;
+}
+.footer-nav_item {
+  display: inline-block;
+  margin-right: 40px;
+}
+
+.footer-nav_item a {
+  text-transform: uppercase;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.footer-links a {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #fff;
+  padding: 15px 12px;
+  margin-right: 20px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.footer-links a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, red, blue);
+  border-radius: 50%;
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+  z-index: -1;
+}
+
+.footer-links a:hover::before {
+  transform: scale(1);
+  transform-origin: center;
+}
+.footer-links i {
+  color: #000;
+  font-size: 20px;
+}
+.footer-links a:hover i {
+  color: #fff;
+}
+
+/* contact */
+#contact {
+  padding-top: 200px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin: 5px 0 20px 0;
+}
+
+.contact-btn {
+  background-color: #2e856f;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.contact-btn:hover {
+  background-color: #006a4a;
 }

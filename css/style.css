@@ -19,7 +19,8 @@
 .button {
   border: 0;
   padding: 20px 15px;
-  background-color: blue;
+  background: linear-gradient(to right, blue 0%, purple, blue 100%);
+  background-size: 200% auto;
   border-radius: 5px;
   color: #fff;
   text-transform: uppercase;
@@ -30,9 +31,7 @@
 }
 
 .button:hover {
-  color: blue;
-  background-color: #fff;
-  outline: 2px solid blue;
+  background-position: right center;
 }
 
 .section__subtile {

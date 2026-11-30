@@ -1,11 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+        }
+
+        aside {
+            height: 100vh;
+            width: 300px;
+            border: 1px solid #ccc;
+        }
+
+        main {
+            height: 100vh;
+            border: 1px solid red;
+            flex-grow: 1;
+        }
+    </style>
 </head>
+
 <body>
-    head
+    <header>
+        <h1>logo</h1>
+    </header>
+
+    <div class="container">
+        <aside>aside</aside>
+        <main>main</main>
+    </div>
 </body>
+
 </html>
